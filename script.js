@@ -85,7 +85,8 @@ const pieces = [
             "images/PCardB7.jpeg", "images/PCardB8.jpeg", "images/PCardB9.jpeg",
             "images/PCardB10.jpeg", "images/PCardB11.jpeg"
         ],
-        price: "£180"
+        price: null,
+        sold: true
     },
     {
         name: "Queen of Hearts",

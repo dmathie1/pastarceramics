@@ -136,7 +136,8 @@ const pieces = [
             "images/Luch1.jpeg", "images/Luch2.jpeg", "images/Luch3.jpeg",
             "images/Luch4.jpeg", "images/Luch5.jpeg"
         ],
-        price: "£30"
+        price: null,
+        sold: true
     },
     {
         name: "Two for Joy",
